@@ -1,0 +1,12 @@
+# cached market data (regenerated on first run via yfinance)
+prices_cache.csv
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# os
+.DS_Store
